@@ -1,0 +1,38 @@
+{
+  "author": "Khoiasd",
+  "manifest_version": 3,
+  "name": "HackBar",
+  "version": "2.3.1",
+  "description": "A HackBar for Google Chrome/Firefox browser. Small tool for pentesting web security.",
+
+  "homepage_url": "https://hackbar.herokuapp.com",
+
+  "icons": {
+    "48": "icons/icon.png"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "devtools_page": "theme/hackbar.html",
+
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "storage",
+    "scripting",
+    "webRequest",
+    "webRequestBlocking"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "action": {
+    "default_icon": "icons/icon.png",
+    "default_title": "HackBar",
+    "default_popup": "popup/popup.html"
+  }
+}
